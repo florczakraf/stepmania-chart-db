@@ -8,6 +8,7 @@ for [GrooveStats](https://groovestats.com), that I host for my personal use.
 - Lilly
 - Piols
 - xelprep
+- zibson
 - zlew
 
 ## Changes between V1 and V2 structure
